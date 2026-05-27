@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Ahmed Pazarda",
+    "level": "A1",
+    "arabic": "ذَهَبَ أَحْمَدُ إِلَى السُّوقِ",
+    "translation": "Ahmed pazara gitti."
+  },
+
+  {
+    "id": 2,
+    "title": "Okul",
+    "level": "A1",
+    "arabic": "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ",
+    "translation": "Öğrenci okula gitti."
+  }
+]
