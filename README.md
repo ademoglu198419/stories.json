@@ -1,0 +1,2 @@
+# stories.json
+StoriesArabic
